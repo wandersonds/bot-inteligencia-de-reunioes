@@ -1,0 +1,8 @@
+sounddevice
+soundfile
+numpy
+openai-whisper
+torch
+streamlit
+requests
+reportlab
